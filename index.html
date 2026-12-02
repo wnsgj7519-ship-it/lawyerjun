@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>허준 변호사 | 법무법인 도울</title>
+<meta name="description" content="부장검사 출신 허준 변호사. 법무법인 도울 변호사. 수사 대응과 형사 자문.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 차분하고 단단한 법률사무소, 과장 없는 존댓말
+   IDEA: 검찰청 사건기록 표지처럼 정돈된 이력과 사건 카드
+   PICTURE: 프로필 사진 액자 + 이력 요약 카드
+   COLOUR and TYPE: 먹색 바탕, 놋쇠빛 포인트(참고 사이트 형식), Noto Serif KR 제목 + Noto Sans KR 본문
+   LAYOUT: 상단 고정 바, 히어로 2단, 업무 분야 → 이유 → 사례 → 약력 → 칼럼 → 절차 → FAQ → 오시는 길 */
+:root{color-scheme:dark;--bg:#15181d;--bg2:#1c2027;--card:#232831;--line:#323944;--ink:#eceae5;--mute:#a3a7ae;--gold:#c9a463;--gold2:#e2c48c}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+a{color:inherit}
+h1,h2,h3{font-family:"Noto Serif KR",serif;line-height:1.2;text-wrap:balance;margin:0}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.alt{background:var(--bg2)}
+.kicker{color:var(--gold);font-size:14px;font-weight:700;margin:0 0 10px}
+.h2{font-size:clamp(28px,4vw,40px);margin-bottom:14px}
+.lead{color:var(--mute);max-width:640px;margin:0 0 36px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap;border:1px solid var(--line)}
+.btn.g{background:var(--gold);color:#1a1712;border-color:var(--gold)}
+.btn.g:hover{background:var(--gold2)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+/* 상단 바 */
+header{position:sticky;top:0;z-index:20;background:rgba(21,24,29,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;padding:12px max(5vw,16px);max-width:1280px;margin:0 auto}
+.logo{text-decoration:none;display:flex;align-items:baseline;gap:10px;flex:none}
+.logo b{font-family:"Noto Serif KR",serif;font-size:20px}
+.logo span{color:var(--mute);font-size:13px}
+nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto}
+nav a{flex:none;text-decoration:none;color:var(--mute);font-size:14px;padding:8px 10px;border-radius:8px}
+nav a:hover{color:var(--ink);background:var(--card)}
+.bar .btn{min-height:40px;padding:0 16px;font-size:14px}
+@media(max-width:900px){nav{display:none}.bar .btn{margin-left:auto}}
+@media(max-width:480px){.logo span{display:none}}
+/* 히어로 */
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,64px);align-items:center}
+.tags{color:var(--gold);font-size:14px;margin:0 0 18px}
+.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.18;margin-bottom:20px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.sub{color:var(--mute);font-size:17px;max-width:600px;margin:0 0 28px}
+.points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px;margin:0 0 30px;padding:0;list-style:none}
+.points b{display:block;font-size:15px}
+.points span{color:var(--mute);font-size:14px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.portrait{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 30px 60px -30px #000}
+.photo{aspect-ratio:4/5;border-radius:14px;background:radial-gradient(120% 80% at 50% 20%,#3a414d,#1d2128);display:grid;place-items:center;position:relative;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
+.portrait h3{font-size:24px;margin:16px 0 2px}
+.portrait p{margin:0;color:var(--mute);font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:clamp(36px,5vw,56px)}
+.stats div{background:var(--bg);padding:22px 18px}
+.stats b{display:block;font-family:"Noto Serif KR",serif;font-size:clamp(22px,3vw,30px);color:var(--gold2);white-space:nowrap}
+.stats span{color:var(--mute);font-size:14px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.portrait{max-width:380px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.points{grid-template-columns:1fr}}
+/* 업무 분야 */
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media(max-width:860px){.grid2,.grid3{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,3vw,32px)}
+.card .en{color:var(--gold);font-size:13px;font-weight:700}
+.card h3{font-size:24px;margin:6px 0 10px}
+.card p{color:var(--mute);margin:0 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px;background:var(--bg2)}
+.mini h3{font-size:20px}
+.case{text-decoration:none;display:flex;flex-direction:column;transition:border-color .2s}
+.case:hover{border-color:var(--gold)}
+.case .meta{color:var(--mute);font-size:13px}
+.case .res{color:var(--gold2);font-size:15px;margin:6px 0 4px}
+.case h3{font-size:19px;margin:6px 0 10px}
+.case p{font-size:15px;flex:1}
+.case .more{color:var(--gold);font-size:14px;font-weight:700}
+/* 이유 */
+.why{counter-reset:w}
+.why .card h3{font-size:21px}
+.why .num{font-family:"Noto Serif KR",serif;color:var(--gold);font-size:28px;display:block;margin-bottom:8px}
+/* 사례·칼럼 빈 자리 */
+.ph{border-style:dashed;background:transparent}
+.ph .tag{display:inline-block;font-size:13px;color:var(--gold);border:1px solid var(--gold);border-radius:6px;padding:2px 8px;margin-bottom:12px}
+.ph h3{font-size:19px;color:var(--mute)}
+.note{font-size:13px;color:var(--mute);margin:18px 0 0}
+/* 약력 */
+.prof{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px)}
+@media(max-width:860px){.prof{grid-template-columns:1fr}}
+.tl{list-style:none;margin:0 0 28px;padding:0;border-left:1px solid var(--line)}
+.tl li{display:grid;grid-template-columns:5.2em 1fr;gap:12px;padding:8px 0 8px 18px;position:relative}
+.tl li::before{content:"";position:absolute;left:-4px;top:17px;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.tl time{color:var(--gold2);font-weight:700;white-space:nowrap}
+.tl h4{margin:0 0 6px;font-size:15px;color:var(--mute);font-weight:500}
+.sub3{font-size:18px;margin:0 0 12px;font-family:"Noto Serif KR",serif}
+/* 절차 */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;border-top:2px solid var(--gold);padding-top:16px}
+.steps li::before{content:"STEP " counter(s);color:var(--gold);font-size:13px;font-weight:700}
+.steps h3{font-size:20px;margin:6px 0 8px}
+.steps p{color:var(--mute);margin:0;font-size:15px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+/* FAQ */
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-weight:700;position:relative;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:6px;top:16px;font-size:24px;color:var(--gold)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{color:var(--mute);margin:0 0 20px;max-width:760px}
+.faq .cat{color:var(--gold);font-size:13px;margin-right:8px}
+/* 오시는 길 */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+@media(max-width:860px){.contact{grid-template-columns:1fr}}
+.dl{display:grid;grid-template-columns:6em 1fr;gap:12px 16px;margin:0}
+.dl dt{color:var(--mute)}
+.dl dd{margin:0}
+.wide{grid-column:1/-1}
+.chan{display:grid;gap:10px}
+.chan a{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;min-height:56px;padding:12px 16px;border:1px solid var(--line);border-radius:12px;text-decoration:none;background:var(--bg2)}
+.chan a:hover{border-color:var(--gold)}
+.chan span{color:var(--gold2);font-size:14px}
+.big{font-family:"Noto Serif KR",serif;font-size:clamp(26px,4vw,36px);color:var(--gold2);white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:32px max(5vw,16px);color:var(--mute);font-size:13px}
+footer p{margin:4px 0}
+.fab{position:fixed;right:16px;bottom:16px;z-index:30;display:none}
+@media(max-width:900px){.fab{display:inline-flex}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="logo" href="#top"><b>허준 변호사</b><span>법무법인 도울 · 부장검사 출신</span></a>
+    <nav aria-label="주요 메뉴">
+      <a href="#practice">업무 분야</a><a href="#why">맡기는 이유</a><a href="#cases">성공사례</a><a href="#profile">변호사 소개</a><a href="#guides">법률가이드</a><a href="#press">논문</a><a href="#faq">자주 묻는 질문</a><a href="#contact">오시는 길</a>
+    </nav>
+    <a class="btn g" href="tel:025233100">전화 상담</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="band">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <p class="tags">수사 대응 · 성범죄 · 마약 · 사기 고소대리 · 민사</p>
+        <h1>수사를 지휘하던 검사의 눈으로,<br><em>이제는 의뢰인 편에서</em><br>사건을 봅니다.</h1>
+        <p class="sub">2005년부터 18년간 서울중앙지검 등 여러 검찰청에서 검사로 일했고, 인천지검 부천지청 형사2부장검사를 끝으로 퇴직했습니다. 수사기관이 사건을 어떻게 보고 판단하는지 알기에, 첫 조사부터 대응 방향을 함께 잡습니다. 직접 상담하고, 직접 수행하고, 끝까지 함께합니다.</p>
+        <ul class="points">
+          <li><b>변호사 직접 상담·수행</b><span>상담한 변호사가 조사 동석부터 재판까지 맡습니다.</span></li>
+          <li><b>수사 초기 대응</b><span>소환 통보, 압수수색 직후가 가장 중요한 시점입니다.</span></li>
+          <li><b>있는 그대로의 설명</b><span>가능성과 위험을 과장 없이 말씀드립니다.</span></li>
+          <li><b>도울의 협업 체계</b><span>민사·행정 쟁점은 법무법인 도울 소송 부문과 함께 검토합니다.</span></li>
+        </ul>
+        <div class="cta">
+          <a class="btn g" href="tel:025233100">사무실 전화 02-523-3100</a>
+          <a class="btn" href="#contact">로톡 · 나의 변호사 상담</a>
+          <a class="btn" href="#cases">성공사례 보기</a>
+        </div>
+      </div>
+      <figure class="portrait" style="margin:0">
+        <div class="photo"><img src="photo.jpg" alt="허준 변호사" width="800" height="812"></div>
+        <h3>허준</h3>
+        <p>법무법인 도울 변호사<br>前 인천지검 부천지청 형사2부장검사</p>
+      </figure>
+    </div>
+    <div class="stats">
+      <div><b>18년</b><span>검사 재직 (2005–2023)</span></div>
+      <div><b>부장검사</b><span>목포지청 형사1부 · 부천지청 형사2부</span></div>
+      <div><b>제44회</b><span>사법시험 합격 · 연수원 34기</span></div>
+      <div><b>박사</b><span>압수·수색 연구 (아주대학교)</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="practice">
+  <div class="wrap">
+    <p class="kicker">PRACTICE</p>
+    <h2 class="h2">수사와 형사 사건을 중심으로</h2>
+    <p class="lead">검찰에서 영업비밀·기술유출, 특수수사, 공안, 성폭력, 해양, 조세·관세 사건을 맡았습니다. 같은 사실관계도 수사 단계에서 어떻게 정리되느냐에 따라 결과가 달라집니다.</p>
+    <div class="grid2">
+      <article class="card">
+        <span class="en">INVESTIGATION</span>
+        <h3>수사 대응 · 고소 대리</h3>
+        <p>소환 통보를 받은 순간부터 진술 방향과 제출 자료를 함께 준비합니다. 피해를 입은 쪽이라면 수사가 실제로 시작되도록 고소장을 정리하고 끝까지 챙깁니다.</p>
+        <ul class="chips"><li>경찰·검찰 조사 동석</li><li>압수수색 대응</li><li>체포·구속 대응</li><li>변호인 의견서</li><li>고소장 작성·고소인 진술 조력</li><li>기술유출·영업비밀</li></ul>
+      </article>
+      <article class="card">
+        <span class="en">SEXUAL OFFENSE</span>
+        <h3>성범죄</h3>
+        <p>검사 시절 다수의 성범죄 사건을 처리했습니다. 고소 전 합의부터 수사, 재판까지 단계마다 할 수 있는 일이 다릅니다.</p>
+        <ul class="chips"><li>성폭력·강제추행</li><li>디지털 성범죄</li><li>미성년 대상 성범죄</li><li>성매매</li><li>고소 전 합의 중재</li></ul>
+      </article>
+    </div>
+    <div class="grid3" style="margin-top:18px">
+      <article class="card mini"><span class="en">DRUGS · GAMBLING</span><h3>마약 · 도박</h3><p>수사 초기 대응과 재판에서의 양형 전략. 재범·구속 사건도 다룹니다.</p></article>
+      <article class="card mini"><span class="en">FRAUD</span><h3>사기 · 재산범죄</h3><p>보이스피싱 연루, 전세사기, 부업사기, 횡령·배임 사건의 방어와 고소 대리.</p></article>
+      <article class="card mini"><span class="en">CIVIL</span><h3>민사 · 손해배상</h3><p>상간소송, 명도소송, 대여금 등 형사와 얽힌 민사 분쟁까지 함께 진행합니다.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band why" id="why">
+  <div class="wrap">
+    <p class="kicker">WHY</p>
+    <h2 class="h2">허준 변호사에게 맡기는 이유</h2>
+    <p class="lead">경력보다 중요한 것은 그 경력이 사건에서 어떻게 쓰이는지입니다.</p>
+    <div class="grid3">
+      <article class="card"><span class="num">01</span><h3>수사를 직접 해 본 경험</h3><p>계좌추적, 통신사실확인자료 요청 등 수사를 직접 수행했습니다. 수사기관이 무엇을 묻고 어디를 보는지, 어떤 증거가 의미를 갖는지 압니다.</p></article>
+      <article class="card"><span class="num">02</span><h3>압수수색 연구로 받은 박사학위</h3><p>수사절차상 압수·수색 제도에 관한 논문으로 아주대학교에서 박사학위를 받았고, 관련 논문을 학회에 발표했습니다.</p></article>
+      <article class="card"><span class="num">03</span><h3>직접 상담, 직접 수행</h3><p>상담한 변호사가 조사 동석, 의견서, 법정 변론까지 맡습니다. 민사·행정 쟁점은 법무법인 도울 소송 부문과 함께 검토합니다.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="cases">
+  <div class="wrap">
+    <p class="kicker">SUCCESS CASES</p>
+    <h2 class="h2">대표 성공사례</h2>
+    <p class="lead">로톡에 직접 올린 해결사례 21건 가운데 일부입니다. 사건마다 결과는 사실관계와 증거에 따라 다릅니다.</p>
+    <div class="grid3">
+      <a class="card case" href="https://www.lawtalk.co.kr/posts/175625"><span class="meta">마약 · 1심 재판</span><b class="res">집행유예 석방</b><h3>LSD·합성대마 재범 구속기소, 선고 당일 석방</h3><p>조건부 기소유예 전력에 재판 중 재범으로 구속된 사건입니다. 단순 투약 목적의 매수라는 점과 재범 방지 계획을 중심으로 양형을 구성해 징역 2년 6월, 집행유예 4년을 받았습니다.</p><span class="more">자세히 보기 →</span></a>
+      <a class="card case" href="https://www.lawtalk.co.kr/posts/143557"><span class="meta">사기 · 고소 대리</span><b class="res">전부 구공판 기소</b><h3>지인에게 수억 원 사기, 고소사실 전부 재판 회부</h3><p>오랜 친분을 이용한 차용·투자 사기 사건입니다. 증거를 사실관계에 맞춰 고소장을 쓰고 고소인 진술을 조력했으며, 의견서를 여러 차례 내 고소사실 전부가 정식재판에 회부됐습니다.</p><span class="more">자세히 보기 →</span></a>
+      <a class="card case" href="https://www.lawtalk.co.kr/posts/196800"><span class="meta">전자금융거래법 · 경찰</span><b class="res">불송치 (혐의없음)</b><h3>대출인 줄 알고 넘긴 계좌, 보이스피싱 연루 방어</h3><p>사회초년생이 대출 절차로 알고 계좌 정보를 넘긴 사건입니다. 관련 대법원 판례와 대출상담사와의 카카오톡 대화를 정리한 의견서로 혐의없음 처분을 받았습니다.</p><span class="more">자세히 보기 →</span></a>
+      <a class="card case" href="https://www.lawtalk.co.kr/posts/196799"><span class="meta">사기 피고소 · 경찰</span><b class="res">불송치 (혐의없음)</b><h3>전세보증금 미반환으로 사기 고소된 임대인</h3><p>만기에 보증금을 돌려주지 못해 고소된 사건입니다. 민사 책임과 별개로 계약 당시 기망이나 편취 의사가 없었다는 점을 의견서로 밝혀 혐의없음 결정을 받았습니다.</p><span class="more">자세히 보기 →</span></a>
+      <a class="card case" href="https://www.lawtalk.co.kr/posts/175629"><span class="meta">손해배상 · 민사</span><b class="res">원고 승소</b><h3>상간소송, 위자료 2,000만 원 인정</h3><p>부정행위 기간이 짧아 불리한 사정이 있었지만, 사실조회와 통화내역 등 정황증거를 충실히 확보해 위자료 2,000만 원 판결을 받았습니다. 미리 가압류를 해 두어 회수도 대비했습니다.</p><span class="more">자세히 보기 →</span></a>
+      <a class="card case" href="https://www.lawtalk.co.kr/posts/148207"><span class="meta">성범죄 · 미성년자</span><b class="res">고소 전 종결</b><h3>미성년자 사이 성추행 주장, 고소 전 합의</h3><p>가해 학생 측을 대리한 사건입니다. 형사사건이 되는 것이 양측에 도움이 될지 함께 따져 보고, 합의 자리에서 양측 보호자의 입장을 조율해 고소 전에 마무리했습니다.</p><span class="more">자세히 보기 →</span></a>
+    </div>
+    <p style="margin:24px 0 0"><a class="btn" href="https://www.lawtalk.co.kr/directory/profile/5910-%ED%97%88%EC%A4%80/case/solution">해결사례 전체 보기 (로톡)</a></p>
+  </div>
+</section>
+
+<section class="band" id="profile">
+  <div class="wrap prof">
+    <div>
+      <p class="kicker">PROFILE</p>
+      <h2 class="h2">변호사 소개</h2>
+      <p class="lead">허준<br>법무법인 도울 변호사</p>
+      <dl class="dl">
+        <dt>사무실</dt><dd>02-523-3100</dd>
+        <dt>이메일</dt><dd>wnsgj75@naver.com</dd>
+        <dt>소속</dt><dd>서울지방변호사회</dd>
+        <dt>언어</dt><dd>한국어, 영어 상담 가능</dd>
+      </dl>
+    </div>
+    <div>
+      <h3 class="sub3">학력 · 자격</h3>
+      <ul class="tl">
+        <li><time>1994</time><span>서울 배재고등학교 졸업</span></li>
+        <li><time>2002</time><span>제44회 사법시험 합격</span></li>
+        <li><time>2003</time><span>고려대학교 졸업 (한국사)</span></li>
+        <li><time>2005</time><span>사법연수원 수료 (제34기)</span></li>
+        <li><time>2014</time><span>Wake Forest University School of Law 석사</span></li>
+        <li><time>2020</time><span>아주대학교 박사</span></li>
+      </ul>
+      <h3 class="sub3">검찰 경력</h3>
+      <ul class="tl">
+        <li><time>2005</time><span>서울동부지방검찰청 검사</span></li>
+        <li><time>2007</time><span>수원지검 평택지청 검사</span></li>
+        <li><time>2009</time><span>광주지검 순천지청 검사</span></li>
+        <li><time>2011</time><span>수원지검 안양지청 검사</span></li>
+        <li><time>2014</time><span>서울중앙지방검찰청 검사</span></li>
+        <li><time>2018</time><span>춘천지방검찰청 검사 · 법조윤리협의회 파견</span></li>
+        <li><time>2019</time><span>춘천지방검찰청 부부장검사</span></li>
+        <li><time>2020</time><span>인천지방검찰청 부부장검사</span></li>
+        <li><time>2021</time><span>광주지검 목포지청 형사1부장검사</span></li>
+        <li><time>2022</time><span>인천지검 부천지청 형사2부장검사</span></li>
+      </ul>
+      <h3 class="sub3">변호사 경력</h3>
+      <ul class="tl">
+        <li><time>2023–</time><span>법무법인 도울 변호사</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="guides">
+  <div class="wrap">
+    <p class="kicker">LEGAL GUIDES</p>
+    <h2 class="h2">법률가이드</h2>
+    <p class="lead">상담에서 자주 받는 질문을 글로 정리했습니다.</p>
+    <div class="grid3">
+      <a class="card case" href="https://www.lawtalk.co.kr/posts/208611"><span class="meta">가정폭력</span><h3>가정폭력 사건과 반의사불벌죄, 합의만으로 끝나지 않는 이유</h3><p>폭행·협박이라도 가정폭력 사건은 전건 송치와 가정보호사건 절차를 거칠 수 있습니다.</p><span class="more">전문 보기 →</span></a>
+      <a class="card case" href="https://www.lawtalk.co.kr/posts/175623"><span class="meta">증거</span><h3>개인이 위법하게 수집한 증거, 재판에서 쓸 수 있나</h3><p>위법수집증거 배제법칙이 수사기관과 일반인에게 어떻게 다르게 적용되는지 정리했습니다.</p><span class="more">전문 보기 →</span></a>
+      <a class="card case" href="https://www.lawtalk.co.kr/posts/149897"><span class="meta">대법원 판례</span><h3>피고인과 변호인 사이 통화녹음 압수는 위법</h3><p>변호인과 의뢰인 사이 비밀을 보호한 대법원 판례를 소개합니다.</p><span class="more">전문 보기 →</span></a>
+      <a class="card case" href="https://www.lawtalk.co.kr/posts/143556"><span class="meta">법 개정</span><h3>친족상도례 형면제 폐지, 무엇이 바뀌었나</h3><p>친족 간 재산범죄가 친고죄로 바뀌면서 달라진 고소 기간과 적용 시점을 설명합니다.</p><span class="more">전문 보기 →</span></a>
+      <a class="card case" href="https://www.lawtalk.co.kr/posts/143554"><span class="meta">디지털 성범죄</span><h3>불법촬영물, 시청이나 다운로드만 해도 처벌될 수 있습니다</h3><p>성폭력처벌법과 아청법상 불법촬영물 관련 처벌 기준을 정리했습니다.</p><span class="more">전문 보기 →</span></a>
+      <a class="card case" href="https://www.lawtalk.co.kr/posts/133051"><span class="meta">사기</span><h3>돈을 갚지 않으면 사기죄 아닌가요?</h3><p>빌려준 돈을 못 받았을 때 사기죄가 성립하려면 무엇이 입증되어야 하는지 설명합니다.</p><span class="more">전문 보기 →</span></a>
+    </div>
+    <p style="margin:24px 0 0"><a class="btn" href="https://www.lawtalk.co.kr/directory/profile/5910-%ED%97%88%EC%A4%80/case/guide">법률가이드 전체 보기 (로톡)</a></p>
+  </div>
+</section>
+
+<section class="band" id="press">
+  <div class="wrap">
+    <p class="kicker">RESEARCH</p>
+    <h2 class="h2">논문</h2>
+    <div>
+      <div>
+        <h3 class="sub3">논문</h3>
+        <ul class="tl">
+          <li><time>2020</time><span>수사절차상 압수·수색의 편제 및 절차 개선에 관한 연구 (아주대학교 박사학위논문)</span></li>
+          <li><time>2020</time><span>일반인의 압수·수색 집행 조력의 근거와 한계 (한국비교형사법학회)</span></li>
+          <li><time>2019</time><span>제3자 동의에 의한 디지털 증거 압수·수색의 한계 (한국비교형사법학회)</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <p class="kicker">PROCESS</p>
+    <h2 class="h2">사건 진행 방식</h2>
+    <p class="lead">처음 상담부터 사건이 끝난 뒤까지 같은 변호사가 함께합니다.</p>
+    <ol class="steps">
+      <li><h3>상담</h3><p>전화나 방문으로 사실관계를 듣고 가능성과 위험을 솔직하게 말씀드립니다.</p></li>
+      <li><h3>쟁점 정리</h3><p>기록과 증거를 검토해 진술 방향, 다툴 쟁점, 합의 여부를 정합니다.</p></li>
+      <li><h3>직접 수행</h3><p>조사 동석, 의견서 작성, 법정 변론을 변호사가 직접 합니다.</p></li>
+      <li><h3>결과 이후</h3><p>항소, 형사보상, 관련 민사 절차까지 이어서 안내합니다.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band alt faq" id="faq">
+  <div class="wrap">
+    <p class="kicker">FAQ</p>
+    <h2 class="h2">자주 묻는 질문</h2>
+    <details><summary><span class="cat">수사</span>경찰 출석 요구를 받았는데, 혼자 가도 되나요?</summary><p>혼자 출석해도 법적으로 문제는 없습니다. 다만 첫 조사에서 한 진술은 이후 절차 내내 기준이 되므로, 출석 전에 사실관계와 진술 방향을 정리해 두시는 것이 좋습니다. 변호인은 조사에 동석할 수 있습니다.</p></details>
+    <details><summary><span class="cat">수사</span>출석 날짜를 미룰 수 있나요?</summary><p>정당한 사유가 있으면 담당 수사관에게 연락해 일정을 조정할 수 있습니다. 연락 없이 출석하지 않는 일이 반복되면 체포영장이 청구될 수 있으니 반드시 미리 조율하셔야 합니다.</p></details>
+    <details><summary><span class="cat">기업</span>회사에 압수수색이 들어왔습니다. 무엇부터 해야 하나요?</summary><p>영장에 적힌 대상과 범위를 먼저 확인하고, 범위를 벗어난 압수에는 이의를 남겨야 합니다. 임직원이 자료를 삭제하거나 옮기면 별도의 증거인멸 문제가 생길 수 있습니다.</p></details>
+    <details><summary><span class="cat">상담</span>상담은 어떻게 받을 수 있나요?</summary><p>사무실 전화(02-523-3100)나 이메일로 연락 주시면 일정을 잡아 드립니다. 로톡과 대한변협 '나의 변호사'에서도 15분 전화상담과 30분 방문상담을 예약하실 수 있습니다. 관련 서류나 출석요구서가 있다면 상담 전에 보내 주시면 더 정확하게 말씀드릴 수 있습니다.</p></details>
+  </div>
+</section>
+
+<section class="band" id="contact">
+  <div class="wrap">
+    <p class="kicker">CONTACT</p>
+    <h2 class="h2">상담 · 오시는 길</h2>
+    <p class="lead">사건은 시작 단계에서 방향이 정해집니다. 편하게 연락 주십시오.</p>
+    <div class="contact">
+      <div class="card">
+        <p class="kicker" style="margin:0">사무실 전화</p>
+        <p class="big" style="margin:4px 0 18px">02-523-3100</p>
+        <div class="cta"><a class="btn g" href="tel:025233100">전화하기</a><a class="btn" href="mailto:wnsgj75@naver.com">이메일 보내기</a></div>
+        <p class="note">이메일 wnsgj75@naver.com</p>
+      </div>
+      <div class="card">
+        <p class="kicker" style="margin:0">온라인 상담 예약</p>
+        <p style="color:var(--mute);margin:6px 0 18px">전화상담·방문상담을 예약하고 의뢰인 후기도 보실 수 있습니다.</p>
+        <div class="chan">
+          <a href="https://www.lawtalk.co.kr/directory/profile/5910-%ED%97%88%EC%A4%80"><b>로톡</b><span>허준 변호사 페이지 →</span></a>
+          <a href="https://www.klaw.or.kr/info/o3xew5329f"><b>대한변협 나의 변호사</b><span>허준 변호사 페이지 →</span></a>
+        </div>
+      </div>
+      <div class="card wide">
+        <dl class="dl">
+          <dt>사무소</dt><dd>법무법인 도울</dd>
+          <dt>주소</dt><dd>서울 서초구 서초대로49길 5, 4층 (서초동, 승보빌딩) 06596</dd>
+          <dt>전화</dt><dd>02-523-3100</dd>
+          <dt>팩스</dt><dd>02-6455-2166</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>법무법인 도울 · 서울 서초구 서초대로49길 5, 4층 · Tel. 02-523-3100</p>
+    <p>광고책임변호사 허준 · 이 홈페이지의 내용은 일반적인 정보 제공을 위한 것이며 개별 사건에 대한 법률 자문이 아닙니다.</p>
+    
+  </div>
+</footer>
+
+<a class="btn g fab" href="tel:025233100">전화 상담</a>
+</body>
+</html>
